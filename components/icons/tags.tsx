@@ -108,6 +108,10 @@ export type TagSlug =
   | 'geos'
   | 'postgis'
   | 'c'
+  | 'qml'
+  | 'quickshell'
+  | 'hyprland'
+  | 'linux'
 
 export type TagMeta = {
   label: string
@@ -171,6 +175,10 @@ export const TAG_REGISTRY: Record<TagSlug, TagMeta> = {
   geos: { label: 'GEOS' },
   postgis: { label: 'PostGIS' },
   c: { label: 'C', iconFile: 'c.svg' },
+  qml: { label: 'QML', iconFile: 'qt.svg' },
+  quickshell: { label: 'Quickshell' },
+  hyprland: { label: 'Hyprland', iconFile: 'hyprland.svg' },
+  linux: { label: 'Linux', iconFile: 'linux.svg' },
   recharts: { label: 'Recharts' },
   i18n: { label: 'i18n' },
   nuxt: { label: 'Nuxt', iconFile: 'nuxt.svg' },

@@ -896,5 +896,24 @@
     "tags": ["typescript", "bun-runtime", "bun-ffi", "c", "geos", "geojson", "postgis", "bun-test", "biome", "git"],
     "category": "Dev Tools/Utils",
     "highlighted": true
+  },
+  {
+    "name": "Caelestia Settings",
+    "showOnHome": true,
+    "openSource": true,
+    "description": {
+      "en": "Unified settings app for a Caelestia + Hyprland system, built as a standalone Quickshell app that reuses Caelestia's own QML components — same fonts, M3 colours, radii, and animations. Manages colour schemes, shell and Hyprland settings, and keybinds through the sanctioned override layers.",
+      "uz": "Caelestia + Hyprland tizimi uchun yagona sozlamalar ilovasi: Caelestia'ning o'z QML komponentlaridan qayta foydalanadigan mustaqil Quickshell ilovasi — xuddi shu shriftlar, M3 ranglari, radiuslar va animatsiyalar bilan. Rang sxemalarini, shell va Hyprland sozlamalarini hamda klaviatura bog'lanishlarini ruxsat etilgan override qatlamlari orqali boshqaradi."
+    },
+    "longDescription": {
+      "en": "Caelestia Settings is a unified settings app for a Caelestia + Hyprland system, built as a standalone Quickshell app that reuses Caelestia's own QML components — the same fonts, colours (M3 palette), corner radii, and animations, and it follows scheme changes live. It manages four domains: Style (Caelestia colour schemes plus the wallpaper-derived dynamic scheme with swatch previews, apply, and light/dark), Shell (bar, launcher, sidebar, and service settings), Hyprland (gaps, rounding, blur, shadow, input, and default apps), and Binds (all variable-driven Hyprland keybinds with live key capture).\n\nEvery write goes through the sanctioned override layers designed for user customisation: shell settings are written to ~/.config/caelestia/shell.json via GlobalConfig — the same API the shell itself uses — while Hyprland settings and keybinds land in the ~/.config/caelestia/hypr-vars.lua override layer and apply instantly via hyprctl keyword or hyprctl reload. The app never writes files owned by the dots, so caelestia update merges these override files and upgrades can't conflict. Colour scheme switching delegates to the caelestia scheme CLI, and the shell plus the app follow along live.\n\nThe window enforces a single instance through an IPC focus handoff — launching it again focuses the running window instead of opening a second one — persists its size across launches, and registers system-wide as a desktop entry for any XDG launcher. The app vendors nothing: it symlinks the installed shell, so Caelestia/Quickshell updates only ever risk the thin glue code. Built entirely in QML on Quickshell for Hyprland.",
+      "uz": "Caelestia Settings — Caelestia + Hyprland tizimi uchun yagona sozlamalar ilovasi bo'lib, Caelestia'ning o'z QML komponentlaridan qayta foydalanadigan mustaqil Quickshell ilovasi sifatida qurilgan — xuddi shu shriftlar, ranglar (M3 palitrasi), burchak radiuslari va animatsiyalar bilan, hamda sxema o'zgarishlarini jonli kuzatadi. U to'rt sohani boshqaradi: Style (Caelestia rang sxemalari va wallpaper'dan olinadigan dinamik sxema — swatch oldindan ko'rish, qo'llash, light/dark bilan), Shell (panel, launcher, sidebar va servis sozlamalari), Hyprland (gaps, rounding, blur, soya, input va standart ilovalar) va Binds (jonli tugma ushlash bilan barcha o'zgaruvchiga asoslangan Hyprland bog'lanishlari).\n\nHar bir yozuv foydalanuvchi sozlamalari uchun mo'ljallangan ruxsat etilgan override qatlamlari orqali boradi: shell sozlamalari ~/.config/caelestia/shell.json fayliga GlobalConfig orqali yoziladi — bu shell'ning o'zi ishlatadigan API; Hyprland sozlamalari va bog'lanishlari esa ~/.config/caelestia/hypr-vars.lua override qatlamiga tushadi va hyprctl keyword yoki hyprctl reload orqali darhol qo'llanadi. Ilova dotlarga tegishli fayllarga hech qachon yozmaydi, shuning uchun caelestia update bu override fayllarini birlashtiradi va yangilanishlar qarama-qarshilik keltira olmaydi. Rang sxemasini almashtirish caelestia scheme CLI'ga topshiriladi va shell ham, ilova ham jonli kuzatib boradi.\n\nOyna IPC fokus uzatish orqali yagona nusxani ta'minlaydi — qayta ishga tushirish ikkinchi oyna ochish o'rniga ishlayotgan oynaga fokus beradi — o'lchamini ishga tushirishlar orasida saqlaydi va har qanday XDG launcher uchun tizim miqyosida desktop yozuvi sifatida ro'yxatdan o'tadi. Ilova hech narsani o'zida saqlamaydi: o'rnatilgan shell'ga symlink qiladi, shuning uchun Caelestia/Quickshell yangilanishlari faqat yupqa glue kodga tegishi mumkin. To'liq QML'da, Hyprland uchun Quickshell ustida qurilgan."
+    },
+    "image": "caelestia-settings.png",
+    "live": null,
+    "source": "https://github.com/AbdukahharS/caelestia-settings",
+    "packageRegistry": null,
+    "tags": ["qml", "quickshell", "hyprland", "linux", "git"],
+    "category": "Desktop Apps"
   }
 ]
