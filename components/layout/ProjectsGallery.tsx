@@ -645,10 +645,20 @@ const ProjectCard = ({ project, index, labels, onOpen }: ProjectCardProps) => {
               {project.badge} ★
             </span>
           )}
-          {project.status && (
-            <span className='absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md bg-[#1a191d]/70 border border-white/15 backdrop-blur-sm text-white/70 text-xs font-semibold tracking-wide'>
-              {project.status}
-            </span>
+          {(project.openSource || project.status) && (
+            <div className='absolute top-2.5 right-2.5 flex items-center gap-1.5'>
+              {project.openSource && (
+                <span className='inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-400/90 text-[#1a191d] text-xs font-bold tracking-wide'>
+                  <IconBrandGithub className='w-3 h-3' />
+                  Open Source
+                </span>
+              )}
+              {project.status && (
+                <span className='px-2 py-0.5 rounded-md bg-[#1a191d]/70 border border-white/15 backdrop-blur-sm text-white/70 text-xs font-semibold tracking-wide'>
+                  {project.status}
+                </span>
+              )}
+            </div>
           )}
         </div>
 
@@ -755,10 +765,20 @@ const ExpandedProjectCard = ({
             {project.badge} ★
           </span>
         )}
-        {project.status && (
-          <span className='absolute top-3 right-3 px-2 py-0.5 rounded-md bg-[#1a191d]/70 border border-white/15 backdrop-blur-sm text-white/70 text-xs font-semibold tracking-wide'>
-            {project.status}
-          </span>
+        {(project.openSource || project.status) && (
+          <div className='absolute top-3 right-3 flex items-center gap-1.5'>
+            {project.openSource && (
+              <span className='inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-400/90 text-[#1a191d] text-xs font-bold tracking-wide'>
+                <IconBrandGithub className='w-3 h-3' />
+                Open Source
+              </span>
+            )}
+            {project.status && (
+              <span className='px-2 py-0.5 rounded-md bg-[#1a191d]/70 border border-white/15 backdrop-blur-sm text-white/70 text-xs font-semibold tracking-wide'>
+                {project.status}
+              </span>
+            )}
+          </div>
         )}
       </div>
 

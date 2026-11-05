@@ -14,6 +14,7 @@ export type Project = {
   category: ProjectCategory
   highlighted?: boolean
   showOnHome?: boolean
+  openSource?: boolean
   badge?: string
   status?: string
   packageRegistry?: string | null

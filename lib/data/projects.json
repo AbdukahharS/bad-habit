@@ -861,6 +861,7 @@
   {
     "name": "Resume Tailor",
     "showOnHome": true,
+    "openSource": true,
     "description": {
       "en": "Personal AI tool that tailors a resume to a job post and renders an exactly-one-page PDF with zero dead space. An OpenCode agent skill writes and audits the content; a zero-dependency Bun script binary-searches the root font size in headless Chromium, prints to PDF, and verifies the fit.",
       "uz": "Rezyumeni ish e'loniga moslashtiradigan va aynan bir sahifali, bo'sh joy qoldirmaydigan PDF yaratadigan shaxsiy AI vositasi. OpenCode agent skill-i kontentni yozadi va tekshiradi; dependensiyasiz Bun skripti headless Chromium-da ildiz shrift o'lchamini binar qidiruv bilan moslaydi, PDF chop etadi va natijani tekshiradi."
@@ -879,6 +880,7 @@
   {
     "name": "bun-geos",
     "showOnHome": true,
+    "openSource": true,
     "description": {
       "en": "Bun-native TypeScript bindings for GEOS 3.14 — the geometry engine inside PostGIS — for complex overlays, topology repair, and coverage algebra at native speed. Zero system dependencies: one of seven platform packages bundles a pinned GEOS build plus a precompiled C shim.",
       "uz": "GEOS 3.14 — PostGIS ichidagi geometriya dvigateli — uchun Bun-native TypeScript bog'lanmalari: murakkab overlaylar, topologiyani tiklash va coverage algebrasi native tezlikda. Tizim dependensiyalari yo'q: yettita platforma paketidan biri pinlangan GEOS buildi va precompiled C shimini olib keladi."
