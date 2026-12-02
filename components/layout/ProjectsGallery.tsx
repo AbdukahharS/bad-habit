@@ -21,6 +21,7 @@ import {
 } from 'react'
 import { getTag, TagChip } from '@/components/icons/tags'
 import type { ProjectCategory } from '@/lib/i18n'
+import { getPackageLabel } from '@/lib/package-label'
 import type { LocalizedProject } from '@/lib/projects'
 
 type Labels = {
@@ -617,6 +618,9 @@ type ProjectCardProps = {
 const ProjectCard = ({ project, index, labels, onOpen }: ProjectCardProps) => {
   const visibleTags = project.tags.slice(0, MAX_CARD_TAGS)
   const hiddenTagCount = project.tags.length - visibleTags.length
+  const packageLabel = project.packageRegistry
+    ? getPackageLabel(project.packageRegistry, labels.packageLabel)
+    : labels.packageLabel
 
   return (
     <article
@@ -721,11 +725,11 @@ const ProjectCard = ({ project, index, labels, onOpen }: ProjectCardProps) => {
               href={project.packageRegistry}
               target='_blank'
               rel='noopener noreferrer'
-              aria-label={`${labels.packageLabel}: ${project.name}`}
+              aria-label={`${packageLabel}: ${project.name}`}
               className='inline-flex items-center gap-1.5 text-xs text-white/35 hover:text-white/70 transition-colors duration-200'
             >
               <IconPackage className='w-3.5 h-3.5' />
-              {labels.packageLabel}
+              {packageLabel}
             </Link>
           )}
         </div>
@@ -745,6 +749,10 @@ const ExpandedProjectCard = ({
   labels,
   onClose,
 }: ExpandedProjectCardProps) => {
+  const packageLabel = project.packageRegistry
+    ? getPackageLabel(project.packageRegistry, labels.packageLabel)
+    : labels.packageLabel
+
   return (
     <article
       data-flip-id={`p:${project.name}`}
@@ -844,10 +852,11 @@ const ExpandedProjectCard = ({
                 href={project.packageRegistry}
                 target='_blank'
                 rel='noopener noreferrer'
+                aria-label={`${packageLabel}: ${project.name}`}
                 className='inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white/[0.04] border border-white/10 text-xs text-white/60 hover:bg-white/10 hover:text-white transition-colors duration-200'
               >
                 <IconPackage className='w-3.5 h-3.5' />
-                {labels.packageLabel}
+                {packageLabel}
               </Link>
             )}
           </div>

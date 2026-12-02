@@ -16,6 +16,7 @@ import Link from 'next/link'
 import React from 'react'
 import { TagChip } from '@/components/icons/tags'
 import type { ProjectCategory } from '@/lib/i18n'
+import { getPackageLabel } from '@/lib/package-label'
 
 type MasonryItem = {
   name: string
@@ -139,7 +140,7 @@ const Masonry: React.FC<MasonryProps> = ({
                         className='inline-flex items-center px-3 py-2 text-xs font-semibold text-orange-300 bg-orange-500/20 hover:bg-orange-500/30 rounded-lg transition-all duration-300 hover:scale-105 border border-orange-500/30'
                       >
                         <IconPackage className='w-3.5 h-3.5 mr-1' />
-                        {packageLabel}
+                        {getPackageLabel(item.packageRegistry, packageLabel)}
                       </Link>
                     )}
                   </div>
