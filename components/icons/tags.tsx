@@ -3,6 +3,9 @@ import Image from 'next/image'
 export type TagSlug =
   | 'nextjs'
   | 'react'
+  | 'react-native'
+  | 'expo'
+  | 'async-storage'
   | 'happy-dom'
   | 'testing-library'
   | 'react-testing-library'
@@ -121,6 +124,9 @@ export type TagMeta = {
 export const TAG_REGISTRY: Record<TagSlug, TagMeta> = {
   nextjs: { label: 'Next.js', iconFile: 'nextjs.svg' },
   react: { label: 'React', iconFile: 'react.svg' },
+  'react-native': { label: 'React Native' },
+  expo: { label: 'Expo' },
+  'async-storage': { label: 'AsyncStorage' },
   'happy-dom': { label: 'Happy DOM' },
   'testing-library': {
     label: 'Testing Library',
